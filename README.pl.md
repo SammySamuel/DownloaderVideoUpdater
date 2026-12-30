@@ -7,20 +7,9 @@ W tym repozytorium są tylko instalatory DownloaderVideo, programu dla Windows d
 ## Instalacja
 
 1. Pobierz `DownloaderVideo-Setup-<wersja>.exe` z [najnowszego wydania](https://github.com/SammySamuel/DownloaderVideoUpdater/releases/latest).
-2. Uruchom go. Windows może pokazać „Nieznany wydawca”: certyfikat jest własny, nie kupiony od firmy.
+2. Uruchom go. Jeśli Windows pokaże ostrzeżenie „Nieznany wydawca”, wybierz „Więcej informacji” → „Uruchom mimo to”.
 
-Od wersji 3.1.0.0 program sam proponuje nowsze wersje. Instaluje je tylko po Twojej zgodzie i tylko wtedy, gdy są podpisane kluczem autora.
-
-## Ręczne sprawdzenie instalatora
-
-```powershell
-(Get-AuthenticodeSignature .\DownloaderVideo-Setup-3.1.0.0.exe).SignerCertificate.Thumbprint
-```
-
-Wynik musi być jednym z tych dwóch:
-
-- `956452E1C78F3423D5FAD0B0A366D305CD63DE02` (klucz główny)
-- `8A73C933C51AB9299CCB5DDD7B5ABE5E265EECA3` (klucz zapasowy)
+Od wersji 3.1.0.0 program sam proponuje nowsze wersje. Instaluje je tylko po Twojej zgodzie.
 
 ## Sieć
 

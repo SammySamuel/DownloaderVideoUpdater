@@ -7,20 +7,9 @@ This repository holds only the installers of DownloaderVideo, a Windows program 
 ## Installation
 
 1. Download `DownloaderVideo-Setup-<version>.exe` from the [latest release](https://github.com/SammySamuel/DownloaderVideoUpdater/releases/latest).
-2. Run it. Windows may show “Unknown publisher”: the certificate is the author's own, not bought from a company.
+2. Run it. If Windows warns about an unknown publisher, choose “More info” → “Run anyway”.
 
-From version 3.1.0.0 the program offers newer versions itself. It installs them only after you agree and only when they are signed with the author's key.
-
-## Checking the installer by hand
-
-```powershell
-(Get-AuthenticodeSignature .\DownloaderVideo-Setup-3.1.0.0.exe).SignerCertificate.Thumbprint
-```
-
-The result must be one of these:
-
-- `956452E1C78F3423D5FAD0B0A366D305CD63DE02` (main key)
-- `8A73C933C51AB9299CCB5DDD7B5ABE5E265EECA3` (backup key)
+From version 3.1.0.0 the program offers newer versions itself. It installs them only after you agree.
 
 ## Network
 
